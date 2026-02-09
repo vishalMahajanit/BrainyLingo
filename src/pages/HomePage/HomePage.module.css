@@ -1,0 +1,88 @@
+.wrap {
+  min-height: 100vh;
+}
+
+.hero {
+  padding: 56px 0 20px;
+  background: radial-gradient(900px 320px at 50% 40%, rgba(123, 97, 255, 0.24), transparent 70%);
+}
+
+.heroInner {
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+}
+
+.heroTitle {
+  font-size: clamp(26px, 4vw, 46px);
+  font-weight: 900;
+  letter-spacing: 0.3px;
+  text-shadow: 0 16px 50px rgba(0, 0, 0, 0.55);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  justify-content: center;
+}
+
+.filterBtn {
+  background: linear-gradient(90deg, rgba(74, 163, 255, 0.18), rgba(123, 97, 255, 0.12));
+}
+
+.clearBtn {
+  background: linear-gradient(90deg, rgba(123, 97, 255, 0.22), rgba(0, 208, 255, 0.16));
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.main {
+  padding: 20px 0 44px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.state {
+  margin: 26px auto;
+  width: min(560px, 100%);
+  padding: 16px 18px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--muted);
+}
+
+.pager {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pagerBtn[disabled] {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pageText {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (min-width: 560px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 920px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+

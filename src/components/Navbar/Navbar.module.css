@@ -1,0 +1,80 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  padding: 14px 0;
+  background: linear-gradient(180deg, rgba(7, 9, 24, 0.85), rgba(7, 9, 24, 0.45));
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.logoMark {
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  background: conic-gradient(from 180deg, var(--accent), var(--accent2), var(--accent));
+  box-shadow: 0 10px 26px rgba(123, 97, 255, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.brandText {
+  font-size: 18px;
+}
+
+.nav {
+  margin-left: auto;
+  display: none;
+  gap: 18px;
+  align-items: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.nav a:hover {
+  color: var(--text);
+}
+
+.active {
+  color: var(--text);
+}
+
+.genre {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.chev {
+  opacity: 0.7;
+}
+
+.signOut {
+  margin-left: auto;
+  padding: 10px 18px;
+  background: rgba(123, 97, 255, 0.12);
+  border-color: rgba(123, 97, 255, 0.35);
+}
+
+@media (min-width: 860px) {
+  .nav {
+    display: flex;
+  }
+  .signOut {
+    margin-left: 0;
+  }
+}
+
